@@ -1,0 +1,14 @@
+# Raw data files (large Excel/xls files from e-Stat, IPSS, Kitakyushu city)
+data/raw/
+
+# Executed notebooks (contain output/images, large)
+notebooks/*_executed.ipynb
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
